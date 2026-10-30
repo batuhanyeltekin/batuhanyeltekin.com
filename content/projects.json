@@ -1,24 +1,37 @@
 [
   {
-    "name": "CLI Portfolio",
-    "description": "A terminal-inspired personal portfolio website built with Next.js, Tailwind CSS, and MDX.",
-    "tags": ["Next.js", "TypeScript", "Tailwind CSS"],
-    "github": "https://github.com/batuhanyeltekin/portfolio",
-    "demo": "https://batuhanyeltekin.com",
-    "featured": true
+    "title": "ForkSCOPE: Charting the Agentic Garden of Forking Paths",
+    "context": "with Arjun Balaji & Prof. Tian Zheng",
+    "tldr": "A human-AI framework that sorts hundreds of AI-generated data analyses into a map of the choices where they diverge, without fixing a decision taxonomy up front.",
+    "abstract": "Even with a fixed dataset and research question, data analysis involves many defensible decisions. Understanding how these choices influence the results is scientifically important but remains challenging. Crowdsourcing and agentic AI can generate hundreds of end-to-end analyses, but scaling generation alone can create a processing bottleneck and an analytic “black hole.” A common workaround is to impose a shared fixed decision taxonomy, which can limit insight and understate uncertainty. We present ForkSCOPE, a human-AI collaboration framework that induces structure bottom-up from the code corpus of end-to-end analyses, without a taxonomy fixed before or after generation, so the organization and evaluation of the garden can scale with the corpus. ForkSCOPE surfaces the charted garden of forking paths through a human-AI collaboration pipeline and an evidence-linked interactive viewer for steering and verification: it spotlights organically identified forks and structures and produces a derived taxonomy and decision map compatible with existing multiverse tools.",
+    "links": [{ "label": "arXiv", "href": "https://arxiv.org/abs/2609.12438" }]
   },
   {
-    "name": "React Data Dash",
-    "description": "An interactive data visualization dashboard for analyzing real-time financial data streams.",
-    "tags": ["React", "D3.js", "WebSockets"],
-    "github": "https://github.com/batuhanyeltekin/react-data-dash",
-    "featured": false
+    "title": "Can LLMs Simulate Novice Programmers' Misconceptions?",
+    "context": "with Prof. Daniel Bauer",
+    "tldr": "We tested 13 LLMs on imitating beginner coding mistakes: frontier models pull it off, while small and code-tuned models keep slipping back into running the code correctly.",
+    "abstract": "We evaluate 13 LLMs on generating, solving, simulating, and diagnosing novice programming misconceptions on code-tracing problems. While frontier models reliably perform these tasks, small models (≤14B) struggle with dynamic execution. Notably, code-tuned models fail during misconception simulation by reverting to correct execution. Finally, misconception diagnosis is significantly easier in True/False formats than in open-ended generation tasks.",
+    "links": [{ "label": "arXiv", "href": "https://arxiv.org/abs/2610.10656" }]
   },
   {
-    "name": "Distributed Cache",
-    "description": "A lightweight, distributed in-memory cache system implemented in Go using Raft consensus.",
-    "tags": ["Go", "Distributed Systems", "Raft"],
-    "github": "https://github.com/batuhanyeltekin/dist-cache",
-    "featured": true
+    "title": "RAG-based Assistant for Contracts in Law School Classes",
+    "context": "with Prof. Talia Gillis · in progress",
+    "tldr": "A retrieval-augmented assistant built on a class-wide contracts database, so law students can learn contracts from real examples.",
+    "links": []
+  },
+  {
+    "title": "Decentralized Health Record Network",
+    "context": "Solidity · React · Node/Express · Ethereum Sepolia",
+    "tldr": "Hospitals keep the medical records while only encrypted pointers go on-chain, so patients choose which doctors can find their records and every access is logged on-chain.",
+    "links": [
+      { "label": "Demo", "href": "https://youtu.be/xfTQRPmLP-M" },
+      { "label": "GitHub", "href": "https://github.com/ahmedabouelnaga/Decentralized-Health-Record-Network" }
+    ]
+  },
+  {
+    "title": "Supermechafighter U.R. 3600 OF DOOM",
+    "context": "DevFest 2026 (MLH) · 2nd place overall",
+    "tldr": "A first-person mech fighting game controlled through computer vision.",
+    "links": [{ "label": "GitHub", "href": "https://github.com/LouisY06/fight" }]
   }
 ]

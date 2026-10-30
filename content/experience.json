@@ -1,26 +1,48 @@
 [
   {
-    "company": "Tech Innovators Inc.",
-    "role": "Senior Software Engineer",
-    "start": "2023-01",
-    "end": "present",
-    "location": "San Francisco, CA (Remote)",
+    "company": "TZStats Lab, Columbia University",
+    "role": "Research Assistant",
+    "start": "May 2026",
+    "end": "Present",
+    "location": "New York, NY",
     "highlights": [
-      "Led the migration of a legacy monolithic application to a microservices architecture using Next.js and Go.",
-      "Improved site performance, resulting in a 40% reduction in P95 latency and a 15% increase in conversion rates.",
-      "Mentored 3 junior engineers and established new frontend testing standards."
+      "Studying how LLMs can act as judges to map the \"garden of forking paths\": the many analytic choices hidden inside data science research repositories.",
+      "Wrote a paper on this work, submitted to ACM CHI 2027."
     ]
   },
   {
-    "company": "Creative Solutions LLC",
-    "role": "Frontend Developer",
-    "start": "2020-05",
-    "end": "2022-12",
+    "company": "Computer Science Dept., Columbia Engineering",
+    "role": "Head Teaching Assistant",
+    "start": "Sep 2025",
+    "end": "Present",
     "location": "New York, NY",
     "highlights": [
-      "Developed interactive data visualization dashboards using React and D3.js.",
-      "Collaborated with the design team to implement a comprehensive design system.",
-      "Reduced bundle size by 30% through code splitting and aggressive tree-shaking."
+      "Head TA for COMS W1004 (Intro to CS in Java), after TA'ing Data Structures in Java in Spring and Summer 2026.",
+      "Own every written assignment for the course and run logistics for TA meetings.",
+      "~52 office hours held, 450+ assignments and ~130 exams graded, plus ongoing forum support."
+    ]
+  },
+  {
+    "company": "SHAPE, Columbia Engineering",
+    "role": "Summer TA & Student Leader",
+    "start": "Jun 2025",
+    "end": "Aug 2025",
+    "location": "New York, NY",
+    "highlights": [
+      "Mentored ~60 students in Intro to CS and ML & AI through labs, debugging sessions, and final projects, writing supplemental notes along the way.",
+      "Created and taught the SHAPE Startup School elective: 23 students each built and pitched a product prototype, with coaching on feature design and go-to-market."
+    ]
+  },
+  {
+    "company": "KoçDigital",
+    "role": "Project Assistant, Corporate AI",
+    "start": "Jul 2024",
+    "end": "Aug 2024",
+    "location": "Istanbul, Türkiye",
+    "highlights": [
+      "Joined the Corporate AI unit of KoçDigital, the BCG-founded digital transformation company of Fortune 500 conglomerate Koç Holding.",
+      "Built a chatbot agent architecture with Python, LangChain/LangGraph, and Azure DevOps that turns plain-English questions into database queries, then analyzes and charts the results.",
+      "Saw it added to KoçDigital's product catalog, and sat in on client and manager meetings that shaped next steps."
     ]
   }
 ]
