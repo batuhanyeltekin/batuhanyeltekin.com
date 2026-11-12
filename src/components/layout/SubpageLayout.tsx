@@ -15,7 +15,7 @@ const NAV_LINKS = [
   { label: "about", href: "/about" },
   { label: "experience", href: "/experience" },
   { label: "resume", href: "/resume" },
-  { label: "projects", href: "/projects" },
+  { label: "research & projects", href: "/projects" },
   { label: "blog", href: "/blog" },
 ];
 
@@ -42,7 +42,7 @@ export default function SubpageLayout({ children, currentPath }: SubpageLayoutPr
               <Link 
                 key={link.href} 
                 href={link.href}
-                className={`hover:text-[var(--color-accent)] transition-colors whitespace-nowrap ${currentPath === link.label ? "text-[var(--color-accent)] font-bold" : ""}`}
+                className={`hover:text-[var(--color-accent)] transition-colors whitespace-nowrap ${`/${currentPath}` === link.href ? "text-[var(--color-accent)] font-bold" : ""}`}
               >
                 {link.label}
               </Link>

@@ -10,7 +10,7 @@ const MENU_ITEMS = [
   { label: "about", href: "/about" },
   { label: "experience", href: "/experience" },
   { label: "resume", href: "/resume" },
-  { label: "projects", href: "/projects" },
+  { label: "research & projects", href: "/projects" },
   { label: "blog", href: "/blog" },
 ];
 
