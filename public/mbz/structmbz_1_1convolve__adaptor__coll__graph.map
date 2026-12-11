@@ -1,0 +1,5 @@
+<map id="mbz::convolve_adaptor" name="mbz::convolve_adaptor">
+<area shape="rect" id="Node000001" title="adaptor for a lazy convolve view, stores kernel" alt="" coords="5,102,162,128"/>
+<area shape="rect" id="Node000002" href="$classmbz_1_1kernel__2d.html" title="a 2D filter kernel of float weights stored in row&#45;major order." alt="" coords="28,5,139,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="86,45,86,102,81,101,81,48"/>
+</map>

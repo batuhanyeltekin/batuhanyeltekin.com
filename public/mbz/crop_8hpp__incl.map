@@ -1,0 +1,13 @@
+<map id="crop.hpp" name="crop.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="76,5,147,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,153,84,178"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="87,34,65,53,44,80,38,109,40,138,35,138,33,109,39,78,61,49,90,29"/>
+<area shape="rect" id="Node000003" href="$image__view_8hpp.html" title=" " alt="" coords="54,79,168,105"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="112,29,114,64,109,63,110,34"/>
+<area shape="rect" id="Node000004" href="$image__concepts_8hpp.html" title=" " alt="" coords="120,153,262,178"/>
+<area shape="poly" id="edge6_Node000001_Node000004" title=" " alt="" coords="132,29,160,49,183,78,193,108,195,138,190,137,188,109,178,80,156,53,132,34"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="99,107,68,143,64,139,102,103"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="125,103,169,142,164,143,124,108"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="154,226,228,252"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="193,177,193,212,189,209,189,180"/>
+</map>

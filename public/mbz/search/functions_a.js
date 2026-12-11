@@ -1,0 +1,4 @@
+var searchData=
+[
+  ['make_5faxis_5fsample_0',['make_axis_sample',['../namespacembz.html#ae0a7e753c38322a2560dd39e1a3aa326',1,'mbz']]]
+];

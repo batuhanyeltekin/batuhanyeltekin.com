@@ -1,0 +1,19 @@
+<map id="artbench.hpp" name="artbench.hpp">
+<area shape="rect" id="Node000001" title=" " alt="" coords="294,5,390,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,79,71,105"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="294,33,87,81,85,76,293,28"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="94,79,155,105"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="308,32,171,78,169,73,302,31"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="178,79,250,105"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="323,31,250,74,248,69,318,32"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="273,79,331,105"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="338,30,318,68,314,63,333,33"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="354,79,412,105"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="350,29,371,66,366,65,348,34"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="437,79,490,105"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="363,29,432,71,427,70,362,34"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="515,79,596,105"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="379,29,507,74,502,74,378,34"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="620,79,698,105"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="391,28,607,78,602,79,390,33"/>
+</map>

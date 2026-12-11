@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@source not "../../public/mbz";
 @plugin "@tailwindcss/typography";
 
 @theme inline {
